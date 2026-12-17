@@ -32,5 +32,6 @@ Saya seorang praktisi strategi bisnis digital berbasis di Pekanbaru, Indonesia. 
 * **LinkedIn:** [linkedin.com/in/haryono-id](https://www.linkedin.com/in/haryono-id/)
 * **Peerlist:** [peerlist.io/haryonobiz](https://peerlist.io/haryonobiz/resume)
 * **F6S:** [f6s.com/member/haryono-id](https://www.f6s.com/member/haryono-id)
+* **Yapp Ink:** [yapp.ink/haryono.biz](https://yapp.ink/haryono.biz)
 * **Kompasiana:** [kompasiana.com/haryonoid4883](https://www.kompasiana.com/haryonoid4883/)
 * **Media Sosial:** [Instagram](https://www.instagram.com/haryono.biz/) • [Threads](https://www.threads.com/@haryono.biz) • [Facebook](https://www.facebook.com/haryono.tv/) • [YouTube](https://www.youtube.com/@haryono-tv)
